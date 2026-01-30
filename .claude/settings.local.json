@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun init:*)",
+      "Bash(bun add:*)",
+      "WebSearch",
+      "Bash(printf:*)",
+      "Bash(bun run:*)",
+      "Bash(find:*)",
+      "WebFetch(domain:www.binance.com)",
+      "Bash(gh auth status:*)",
+      "Bash(git init)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
